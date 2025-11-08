@@ -30,6 +30,9 @@ class Happy(Smiley, Blinkable):
         for pixel in eyes:
             self.pixels[pixel] = self.BLANK if wide_open else self.YELLOW
 
+    def complexion(self):
+        super().complexion()
+
     def blink(self, delay=0.25):
         """
        Blinks the smiley's eyes once
